@@ -9,30 +9,30 @@ permalink: /taskmaster/
 **Dimir · Commander · Copy effects and graveyard control**  
 [Current deck on Mythic Tools](https://mythic.tools/user/52KHz6/deck/65vSBP) · Checked December 11, 2026 · 100 cards including the commander
 
+[Opening hands](#opening-hands) · [Synergies](#your-best-card-synergies) · [Signature plays](#signature-plays) · [Mistakes](#mistakes-to-avoid) · [Decklist](#decklist)
+
+## Welcome to the Deck
+
 Imagine an opponent spends their whole turn casting a creature with a lethal attack trigger. You untap, look across the table, and realize they’ve just handed you your best play. That’s the pleasure of Taskmaster. You get a new choice every turn, and the most interesting card in your deck might belong to someone else.
 
-[Opening hands](#opening-hands) · [Signature plays](#signature-plays) · [Decklist](#decklist)
-
-## Before you shuffle
-
-- **Keep** three lands with a path to blue and black, plus an early play or interaction. Arcane Signet is excellent. A hand full of expensive copy effects asks the table to give you both time and targets.
-- **Before your turn begins**, pick a likely face and a backup. Check every graveyard as well as the battlefield.
-- **Ask what the creature does after it enters.** Flying, deathtouch, attack triggers and ongoing abilities can all matter immediately. An enters-the-battlefield ability has already missed its moment.
-- **Before passing**, remember that your choice also has to serve you through three opponents’ turns. Sometimes the best face is a blocker.
-
-## Meet your commander
+## Understanding Your Commander
 
 Photographic Reflexes triggers at the beginning of your first main phase. Choose up to one creature on the battlefield or one creature card in any graveyard. Taskmaster takes its characteristics until your next turn, with the exceptions specified on his card, including keeping his own name. Casting him during your main phase means that turn’s trigger has already passed. Plan for the first payoff on your next turn.
 
 A creature card stays in its graveyard when you copy it. If an opponent exiles your target in response, the ability loses its target. Once the copy has resolved, removing the original leaves your borrowed face intact. [Official Marvel Super Heroes release notes](https://media.wizards.com/2026/downloads/MSH_Release_Notes_N6hMZoes90/zfGb4BJ8Bf_EN_MTGMSH_ReleaseNotes_20260513.pdf#page=58)
 
-## Opening hands
+## Before You Shuffle
+
+- **Keep** three lands with a path to blue and black, plus an early play or interaction. Arcane Signet is excellent. A hand full of expensive copy effects asks the table to give you both time and targets.
+- **Before your turn begins**, pick a likely face and a backup. Check every graveyard as well as the battlefield.
+
+### Opening Hands
 
 **Keep — Command Tower, Island, Swamp, Arcane Signet, Baleful Strix, Counterspell, Body Double.** Against a quiet opening, lead on mana and cast Signet on turn two. Against a fast creature start, Strix draws you a card and makes attacking you expensive. With two blue sources you also have the option to hold Counterspell. Body Double gives the hand a purpose after the first creatures trade.
 
 **Mulligan — Swamp, Ifnir Deadlands, Body Double, Dragonlord Silumgar, Syr Konrad, the Grim, Quick Study, Counterspell.** The cards are powerful, but neither land produces blue. Even drawing an Island leaves Counterspell waiting for another blue source. Take the fresh seven on your first multiplayer mulligan.
 
-## Your game plan
+## Your Game Plan
 
 **Early turns.** Develop both colors. Stitcher’s Supplier can seed your graveyard immediately. Otherworldly Gaze lets you choose which cards go there and which you’ll draw. Before putting an expensive creature in the graveyard, check whether its best ability will actually work on Taskmaster. When you need your next land drop, leave the land on top.
 
@@ -40,12 +40,22 @@ A creature card stays in its graveyard when you copy it. If an opponent exiles y
 
 **Late turns.** Look for a face that can end the game. Count evasion, attack triggers and commander damage separately for each opponent. When combat stalls, Syr Konrad gives your graveyard engine another way to finish. After a wipe, check the new graveyard targets before deciding whether to recast Taskmaster or deploy Body Double.
 
-## Signature plays
+### Closing the Game
+
+- **Commander damage.** Taskmaster remains your commander through every face change. Damage dealt in combat as different creatures adds toward the same 21 against each opponent. Prioritize a clean attack on the player you’ve already hit when it puts them within reach.
+- **Drain the table.** Syr Konrad rewards creature deaths and creatures moving through graveyards. Hold a Supplier for a turn if doubling those triggers will make a meaningful difference.
+
+## Your Best Card Synergies
+
+- **Otherworldly Gaze + Body Double.** Put a creature with a strong entry ability into your graveyard and leave your next draw on top. Body Double can enter as that creature even if Taskmaster is unavailable.
+- **Stitcher’s Supplier + Victimize.** Supplier fills the graveyard on entry, pays the sacrifice when Victimize resolves and fills the graveyard again when it dies.
+- **Syr Konrad, the Grim + Taskmaster.** Taskmaster keeps his name, so both legends can stay in play. Every creature card milled now triggers both abilities.
+
+## Signature Plays
 
 **The Titan you never had to cast.** If Grave Titan is in any graveyard, borrow its face before combat. You get no Zombies just for copying it, but attacking as the Titan makes two untapped 2/2 Zombies that can block on the way back. On a later turn, copy something else and keep the tokens.
 
 **Turn Supplier into a second wave.** With Grave Titan and Baleful Strix in your graveyard, cast Victimize targeting both. As it resolves, sacrifice Stitcher’s Supplier to bring the two targets back tapped. Titan makes two Zombies, Strix draws a card, and Supplier mills three. Choose both targets before sacrificing Supplier: the cards it mills can fuel your next play. With two mana and only one good target, Animate Dead can bring a creature back from any graveyard instead.
-
 
 **Two Konrads, one Supplier.** With your own Syr Konrad on the battlefield, copy him with Taskmaster. The two can coexist because Taskmaster keeps his name. Now cast Stitcher’s Supplier. For each creature card it mills, both Konrad abilities trigger, each dealing 1 damage to every opponent. Mill two creatures and each opponent takes 4. The number depends on what you mill, but you know the stakes before you commit the Supplier.
 
@@ -53,11 +63,17 @@ A creature card stays in its graveyard when you copy it. If an opponent exiles y
 
 **Turn a removal spell into a combat trick for next turn.** An opposing flyer with a strong attack trigger is getting out of hand. Destroy it on the end step before your turn. If it stays in the graveyard, choose it when your first main phase begins. A Taskmaster you’ve controlled since your turn began can attack in the new form. The original creature stays available for a later turn.
 
-## Closing the game
+## Important Tips & Tricks
 
-- **Commander damage.** Taskmaster remains your commander through every face change. Damage dealt in combat as different creatures adds toward the same 21 against each opponent. Prioritize a clean attack on the player you’ve already hit when it puts them within reach.
-- **Drain the table.** Syr Konrad rewards creature deaths and creatures moving through graveyards. Hold a Supplier for a turn if doubling those triggers will make a meaningful difference.
-- **Win the long game.** Use Counterspell or Drown in the Loch to protect a decisive play. Drown checks the relevant player’s graveyard, so count it before committing your mana. Kalitas can stabilize against creature decks, but his exile effect can also remove opposing creatures you had hoped to copy later.
+- **Ask what the creature does after it enters.** Flying, deathtouch, attack triggers and ongoing abilities can all matter immediately. An enters-the-battlefield ability has already missed its moment.
+- **Before passing**, remember that your choice also has to serve you through three opponents’ turns. Sometimes the best face is a blocker.
+- **Count before casting Drown in the Loch.** Check the graveyard of the spell’s or creature’s controller. You need at least as many cards there as the target’s mana value.
+
+## Mistakes to Avoid
+
+- **Waiting until your main phase to fill the graveyard.** Choose the target as the trigger goes on the stack. Cast Otherworldly Gaze during upkeep if you need a better option.
+- **Counting on a second choice.** If your target disappears in response, you can’t switch to your backup. Choose a safer target when an opponent can exile cards.
+- **Losing a future face to Kalitas.** While you control Kalitas, opposing nontoken creatures that would die are exiled instead. Remove a creature you want to borrow before casting him.
 
 ## Decklist
 

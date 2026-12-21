@@ -8,23 +8,45 @@ permalink: /yennett/
 
 **White–Blue–Black · Commander · Top-of-library control**
 
+[Opening hands](#opening-hands) · [Synergies](#your-best-card-synergies) · [Signature plays](#signature-plays) · [Mistakes](#mistakes-to-avoid) · [Decklist](#decklist)
+
+## Welcome to the Deck
+
+Your best seven-drop might already be in your hand. With Brainstorm and a clear attack, you can put it back on top and let Yennett cast it before anyone blocks. The trick is knowing when to set up that attack and when to settle for another card.
+
 This is the charity deck from Cardboard & Coffee that inspired Don’s deck shelf. Their guide, **Odds in Your Favor**, came with the deck. [Read Cardboard & Coffee’s original Deck Tech](https://cardboardandcoffeeshop.com/pages/deck-tech-yennett-cryptic-sovereign-ck167514665).
 
-[Opening hands](#opening-hands) · [Signature plays](#signature-plays) · [Decklist](#decklist)
+## Understanding Your Commander
 
-## Before you shuffle
+Yennett is a 3/5 Sphinx with flying, vigilance and menace. When she attacks, reveal the top card of your library. If its mana value is odd, you may cast it immediately without paying its mana cost, even if it’s a sorcery. If you don’t cast a spell this way, draw a card.
 
-Your first goal is five mana including white, blue and black. Once Yennett can attack, the top of your library becomes a second hand. Her trigger happens as you declare the attack. Pick the safest opponent, even if someone else has the creature you want to remove with your free spell.
+Declaring the attack is enough. Removing Yennett afterward leaves the trigger on the stack. She can attack the safest opponent while your free removal spell deals with a threat elsewhere.
 
-**Before combat:** Draw for the turn, finish any searches that shuffle your library, then set up your reveal. An odd mana value lets you cast the card for free. If you leave it there, Yennett draws you that card instead. Flying and menace help her attack safely, and vigilance leaves her available to block.
+## Before You Shuffle
 
-## Opening hands
+Look for a route to five mana with white, blue and black, plus an early play. One expensive creature is fine if the rest of your hand works without it.
+
+### Opening Hands
 
 **Keep:** Arcane Sanctum, Island, Plains, Arcane Signet, Brainstorm, Luminate Primordial, Swords to Plowshares. Sanctum is your first land and Signet is your second-turn play. You already have all three colors. One more land gets you to Yennett. Save Brainstorm if you can: that expensive Primordial is the card you’ll want to put back just before your first attack.
 
 **Mulligan:** Island, Remote Isle, Crystal Ball, Fumigate, Diluvian Primordial, Windreader Sphinx, Drogskol Reaver. Crystal Ball looks tempting, but you need a third land just to cast it. You’re still missing two colors and have little to do if the table gets moving.
 
-## Signature plays
+## Your Game Plan
+
+**Early turns.** Get tapped lands down and use Arcane Signet or a Talisman to fill the missing color. Spend Brainstorm to find land if you must. Otherwise save it for combat.
+
+**Middle turns.** Give Yennett a turn to get ready. If the table threatens a wipe, develop Crystal Ball and keep mana open instead. On your attack turn, draw first, finish any searches, then arrange the reveal.
+
+**Late turns.** Drogskol Reaver turns an open attack into two combat-damage steps, with lifelink and a possible card from each. When opponents have better creatures than you do, check their graveyards before combat: a well-timed Sepulchral Primordial can rebuild your side after a wipe. Keep track of your untapped mana. A free creature from Yennett can advance your board while you hold Absorb or Aetherize for the player who tries to race you.
+
+## Your Best Card Synergies
+
+- **Brainstorm + Yennett.** Turn an expensive card stranded in hand into a free spell. Put the card you want to cast above the one you want to draw next turn.
+- **Trinket Mage + Witching Well.** Find the Well, finish shuffling, then cast it to scry two. Leave the best odd spell on top for combat.
+- **Merfolk Looter + Body Double.** Discard a Primordial you can’t afford. Body Double can enter as that Primordial for five mana and trigger its entry ability.
+
+## Signature Plays
 
 **Turn Brainstorm into removal for the whole table.** With Yennett ready to attack, cast Brainstorm and put Luminate Primordial on top. Attack the opponent least able to block. Cast the Primordial off the trigger and exile up to one creature per opponent before blockers are declared. The Primordial stays home while Yennett finishes combat.
 
@@ -32,9 +54,17 @@ Your first goal is five mana including white, blue and black. Once Yennett can a
 
 **Choose when to wipe.** Reveal Fumigate while ahead and you can draw it for later. If the table has run away from you, cast it and accept losing Yennett. Time Wipe gives you another line: return Yennett to your hand before the remaining creatures are destroyed, then cast her from hand on a later turn.
 
-## How to close
+## Important Tips & Tricks
 
-Drogskol Reaver turns an open attack into two combat-damage steps, with lifelink and a possible card from each. When opponents have better creatures than you do, check their graveyards before combat: a well-timed Sepulchral Primordial can rebuild your side after a wipe. Keep track of your untapped mana. A free creature from Yennett can advance your board while you hold Absorb or Aetherize for the player who tries to race you.
+- **Cast Portent before combat.** Target yourself and arrange the best reveal on top. The draw waits until the next turn’s upkeep.
+- **Use Crystal Ball with the attack trigger pending.** You can wait until Yennett is attacking to spend the mana. Once you reveal the card, the chance to scry has passed.
+- **Count legal blockers in pairs.** A lone flyer can’t block Yennett. Check for creatures with reach too.
+
+## Mistakes to Avoid
+
+- **Drawing your payoff with Opt.** Opt draws immediately after you scry. Use it before arranging the top card.
+- **Expecting Absorb to work just because it costs three.** It needs a spell to target. On an otherwise empty stack, draw it and hold up mana.
+- **Casting every free spell.** If Fumigate would destroy your winning board, take it into hand as insurance.
 
 ## Decklist
 
@@ -138,4 +168,3 @@ The 100 cards in Cardboard & Coffee’s supplied list, including the commander.
 - 1 [Temple of Enlightenment](https://scryfall.com/search?q=!%22Temple%20of%20Enlightenment%22)
 - 1 [Temple of Silence](https://scryfall.com/search?q=!%22Temple%20of%20Silence%22)
 - 1 [Terramorphic Expanse](https://scryfall.com/search?q=!%22Terramorphic%20Expanse%22)
-
