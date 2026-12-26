@@ -28,19 +28,21 @@ A creature card stays in its graveyard when you copy it. If an opponent exiles y
 
 ### Quick swaps
 
-**Travel: Bracket 2 (Battlecruiser) → Bracket 3 (Clash).** This is a proposed pregame kit. The 100 below are the travel deck. Confirm Narset is free before packing; the other four upgrades were listed in Bulk. Keep Sol Ring and Otherworldly Gaze in both builds.
+**Travel: Bracket 2 (Battlecruiser) → Bracket 3 (Clash).** The 100 cards below are the travel build. For Clash, swap left to right before the game. Keep Sol Ring, Otherworldly Gaze and Didn't Say Please in both builds.
 
 | Travel: take out | Clash: put in | Why |
 |---|---|---|
-| Scarblade Scout | Narset, Parter of Veils | Limit opposing draws and dig for interaction. You lose an early lifelinker and two cards of self-mill. |
-| Negate | An Offer You Can't Refuse | Hold up one blue after casting Taskmaster. Save it for a threat worth giving away two Treasures. |
-| Atlantean Skirmisher | Thirst for Discovery | Keep mana open, then draw three at end step. Discard a spare basic or pitch two cards to set up your next face. |
-| Potioner's Trove | Dark Ritual | Trade lasting fixing for a burst of black mana. With an Island and a Swamp you can cast Taskmaster on turn two. |
-| Waterlogged Hulk | Whispersilk Cloak | Turn a large copied body into an unblockable attacker. Bestow Nighthowler before equipping; shroud stops your targeting too. |
+| Aetherize | Cyclonic Rift | Answer one troublesome permanent early or overload for seven to clear opposing nonlands. You give up the four-mana answer to a wide attack. |
+| Negate | Fierce Guardianship | Protect a resolved Taskmaster even when tapped out. Before he resolves, budget three mana unless you already control another commander. |
+| Scarblade Scout | Demonic Tutor | Trade an early blocker for whichever card the board demands: Rogue’s Passage, Victimize or a reset. |
+| Atlantean Skirmisher | Thirst for Discovery | Hold up interaction, then draw three at end step. Discard a spare basic or pitch two cards to set up your next face. |
+| It Doesn't Add Up | An Offer You Can't Refuse | Keep one blue open to fight a counterspell on Taskmaster. Save it for a threat worth giving away two Treasures. |
 
-**Before shuffling:** Agree on the bracket, exchange all five pairs, set the outgoing cards aside and count 99 plus Taskmaster. Announce Narset, the one Game Changer. This kit aims for more disruption without adding a two-card combo. Leave Braids, Cabal Minion out: repeated sacrifices can pressure lands and slow the whole table.
+**Before shuffling:** Agree on Clash. Announce the first three cards in the right column as your three Game Changers. Set the five cuts aside and count 99 plus Taskmaster. Keep Narset out unless she replaces Demonic Tutor one-for-one against heavy draw decks.
 
-**Back to travel:** Remove the right column, return the left, and check for 32 creatures, 16 instants, 5 sorceries, 7 artifacts, 3 enchantments and 36 lands plus the commander. Check that Narset is out. [Wizards’ bracket guide](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026).
+**Timing trick:** If the best creature to copy belongs to an opponent, let Taskmaster’s trigger resolve first, then overload Rift before combat. The original goes back to hand and Taskmaster keeps the copied abilities. If your target is in a graveyard, you can instead cast Rift on the end step before your turn and untap with all your mana.
+
+**Back to travel:** Reverse all five rows, including the Narset substitution if used. Count 32 creatures, 16 instants, 5 sorceries, 7 artifacts, 3 enchantments and 36 lands plus the commander. Check that all Game Changers are out. [Wizards’ bracket guide](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026).
 
 ### Opening Hands
 
